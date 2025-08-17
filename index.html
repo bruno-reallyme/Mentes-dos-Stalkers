@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stalkers — Universo Reallyme</title>
+  <style>
+    body {margin:0; font-family: Arial, sans-serif; background:#0d0d0d; color:#f4f4f4;}
+    header {background: linear-gradient(135deg, #d32f2f, #7b1fa2); padding:2rem; text-align:center;}
+    header h1 {margin:0; font-size:2.5rem;}
+    header p {margin-top:0.5rem; color:#f8bbd0;}
+
+    main {max-width:1000px; margin:2rem auto; padding:0 1rem;}
+
+    .menu {display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-bottom:2rem;}
+    .menu button {
+      background:#e91e63; color:white; border:none; padding:1rem 1.5rem;
+      border-radius:1rem; font-size:1rem; cursor:pointer; transition:0.2s;
+    }
+    .menu button:hover {background:#c2185b; transform:scale(1.05);}
+
+    .section {display:none; background:#1e1e1e; border-radius:1rem; padding:1.5rem; margin-bottom:1.5rem;}
+    .section.active {display:block; animation:fadeIn 0.5s ease;}
+
+    @keyframes fadeIn {from{opacity:0; transform:translateY(10px);} to{opacity:1; transform:translateY(0);}}
+
+    .quiz button {
+      margin:0.5rem 0.5rem 0 0; padding:0.5rem 1rem; border:none;
+      border-radius:0.5rem; cursor:pointer; background:#673ab7; color:white;
+    }
+    .quiz button:hover {background:#4527a0;}
+    .result {margin-top:1rem; padding:0.8rem; border-radius:0.0rem; background:#311b92;}
+
+    footer {text-align:center; padding:2rem 1rem; background:#111; font-size:0.9rem; color:#aaa;}
+    footer a {color:#e91e63; text-decoration:none;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Stalkers: obsessão sem correspondência</h1>
+    <p>Um mergulho psicológico, emocional e cultural em torno da perseguição e vigilância indesejada.</p>
+  </header>
+
+  <main>
+    <div class="menu">
+      <button onclick="showSection('psicologia')">Visão Psicológica</button>
+      <button onclick="showSection('emocional')">Aspecto Emocional</button>
+      <button onclick="showSection('literatura')">Na Literatura</button>
+      <button onclick="showSection('filmes')">No Cinema & Séries</button>
+      <button onclick="showSection('musicas')">Na Música</button>
+      <button onclick="showSection('quiz')">Quiz Interativo</button>
+      <button onclick="showSection('alertas')">Sinais de Alerta</button>
+    </div>
+
+    <section id="psicologia" class="section">
+      <h2>Visão Psicológica</h2>
+      <p>O stalking, ou perseguição obsessiva, é um comportamento complexo que vai além da admiração. Psicologicamente, ele pode estar enraizado em uma profunda necessidade de controle e no desejo de dominar a vida de outra pessoa. Muitos stalkers possuem uma visão distorcida da realidade e acreditam que têm direito à atenção ou afeto da vítima, ignorando completamente seus limites e rejeição.</p>
+      <p>Esse comportamento frequentemente está associado a transtornos de personalidade, como o Transtorno de Personalidade Borderline (marcado pelo medo de abandono), o Transtorno de Personalidade Narcisista (que gera um senso de direito e grandiosidade), e o Transtorno de Personalidade Antissocial. Além disso, a obsessão pode ser um sintoma de outras condições, como delírios erotomaníacos (onde a pessoa acredita que alguém, muitas vezes famoso, está apaixonado por ela).</p>
+      <p>Em sua essência, o stalking é uma manifestação de carência afetiva, insegurança e incapacidade de lidar com a rejeição. O perseguidor se torna obcecado por sua fantasia, e a vítima se torna um objeto para satisfazer suas necessidades emocionais e de controle.</p>
+    </section>
+
+    <section id="emocional" class="section">
+      <h2>Aspecto Emocional</h2>
+      <p>Para a vítima, os impactos emocionais do stalking são devastadores e duradouros. O que começa com um desconforto evolui rapidamente para um estado de medo constante e ansiedade. A sensação de segurança, tanto em casa quanto em público, é completamente destruída.</p>
+      <p>A perseguição gera um ciclo de hipervigilância, onde a vítima está sempre em alerta, verificando o ambiente, redes sociais e mensagens, com medo de um novo contato. Esse estado de estresse crônico pode levar a sérias consequências psicológicas, como o desenvolvimento de Transtorno de Estresse Pós-Traumático (TEPT), depressão profunda, crises de pânico e transtornos do sono. A vítima também pode se isolar socialmente, cortando laços com amigos e familiares para tentar se proteger.</p>
+      <p>A obsessão do stalker muitas vezes faz com que a vítima se sinta culpada ou responsável pela situação, levando a uma perda significativa de autoconfiança e autonomia. A recuperação emocional é um processo longo e complexo, que exige apoio psicológico e, em muitos casos, medidas de segurança rigorosas.</p>
+    </section>
+
+    <section id="literatura" class="section">
+      <h2>Na Literatura</h2>
+      <ul>
+        <li><em>O Morro dos Ventos Uivantes</em> — Relações marcadas por possessividade e paixão obsessiva.</li>
+        <li><em>Rebecca</em> (Daphne du Maurier) — Atmosfera de vigilância e memória sufocante da primeira esposa.</li>
+        <li><em>Misery</em> (Stephen King) — Uma fã obsessiva mantém seu autor favorito em cativeiro.</li>
+        <li><em>O Colecionador</em> (John Fowles) — Um homem sequestra a mulher pela qual é obcecado.</li>
+        <li><em>Lolita</em> (Vladimir Nabokov) — Obsessão e desejo distorcido narrados de forma perturbadora.</li>
+        <li><em>O Lado Bom da Vida</em> (Matthew Quick) - O protagonista, Pat Solitano, lida com uma ordem de restrição após um incidente, e a história explora temas de obsessão e recuperação.</li>
+        <li><em>O Perfume</em> (Patrick Süskind) - O protagonista é obcecado por criar o perfume perfeito, o que o leva a atos extremos.</li>
+      </ul>
+    </section>
+
+    <section id="filmes" class="section">
+      <h2>No Cinema & Séries</h2>
+      <ul>
+        <li><em>Atração Fatal</em> (1987) — Relação extraconjugal que evolui para perseguição.</li>
+        <li><em>Obsessiva</em> (2009) — Mostra rivalidade feminina marcada pela perseguição doentia.</li>
+        <li><em>Cisne Negro</em> (2010) — Pressão psicológica e obsessão pela perfeição.</li>
+        <li><em>Garota Exemplar</em> (2014) — Manipulação e controle obsessivo em um casamento.</li>
+        <li><em>Você (You)</em>, série — Retrata um perseguidor que acredita estar vivendo uma história de amor.</li>
+        <li><em>Dirty John</em>, série — Baseada em fatos reais de manipulação e obsessão.</li>
+        <li><em>O Homem Invisível</em> (2020) — Uma mulher é atormentada por seu ex-namorado abusivo, que se torna invisível.</li>
+        <li><em>stalker</em> (2022), série — Um ex-namorado de um policial fica obcecado com ele e tenta de tudo para chamar a atenção dele.</li>
+        <li><em>O Silêncio dos Inocentes</em> (1991) — Um assassino em série obcecado por pele e transformação.</li>
+      </ul>
+    </section>
+
+    <section id="musicas" class="section">
+      <h2>Na Música</h2>
+      <ul>
+        <li><em>Every Breath You Take</em> — The Police. Canção muitas vezes confundida como romântica, mas que fala sobre vigilância constante.</li>
+        <li><em>Stan</em> — Eminem feat. Dido. Retrata a obsessão de um fã em cartas cada vez mais perturbadas.</li>
+        <li><em>Obsessed</em> — Mariah Carey. Uma resposta irônica a um comportamento obsessivo direcionado a ela.</li>
+        <li><em>Paparazzi</em> — Lady Gaga. Explora a perseguição da mídia e fãs de forma metafórica e sombria.</li>
+        <li><em>Every Little Thing She Does Is Magic</em> — The Police. Outro exemplo de fascínio que beira a obsessão.</li>
+        <li><em>I Will Possess Your Heart</em> — Death Cab for Cutie. Narra uma insistência unilateral e obsessiva em conquistar alguém.</li>
+        <li><em>The Way I Am</em> - Eminem. A letra detalha a frustração e a pressão sobre a vida de Eminem, incluindo a perseguição e a intrusão de fãs e da mídia.</li>
+        <li><em>Animals</em> - Maroon 5. A música aborda a ideia de perseguir alguém como um predador, com letras que se referem a "caçar" a pessoa.</li>
+      </ul>
+    </section>
+
+    <section id="quiz" class="section quiz">
+      <h2>Quiz Interativo</h2>
+      <p><strong>1.</strong> Qual é o impacto mais comum do stalking na vítima?</p>
+      <button onclick="feedback(this,'Correto! Gera ansiedade e medo.')">Ansiedade e medo</button>
+      <button onclick="feedback(this,'Errado. Felicidade não é resultado do stalking.')">Felicidade</button>
+      <div class="result" id="quizResult1"></div>
+
+      <p><strong>2.</strong> Qual destes pode ser considerado um sinal de alerta do stalking?</p>
+      <button onclick="feedback(this,'Correto! Monitoramento constante em redes sociais é um sinal de alerta.')">Monitoramento em redes sociais</button>
+      <button onclick="feedback(this,'Errado. Presentes ocasionais consensuais não configuram stalking.')">Presentear de forma consensual</button>
+      <div class="result" id="quizResult2"></div>
+
+      <p><strong>3.</strong> Qual das obras a seguir retrata um fã obcecado que mantém seu ídolo em cativeiro?</p>
+      <button onclick="feedback(this,'Correto! O livro Misery, de Stephen King, mostra esse cenário.')">Misery, de Stephen King</button>
+      <button onclick="feedback(this,'Errado. Rebecca aborda vigilância, mas não esse caso.')">Rebecca, de Daphne du Maurier</button>
+      <div class="result" id="quizResult3"></div>
+
+      <p><strong>4.</strong> A perseguição obsessiva pode se manifestar de forma eletrônica, conhecida como:</p>
+      <button onclick="feedback(this,'Correto! Cyberstalking é a forma eletrônica de perseguição.')">Cyberstalking</button>
+      <button onclick="feedback(this,'Errado. Smishing é um tipo de golpe de phishing por SMS.')">Smishing</button>
+      <div class="result" id="quizResult4"></div>
+
+      <p><strong>5.</strong> A perseguição obsessiva (stalking) é um crime no Brasil, previsto em qual lei?</p>
+      <button onclick="feedback(this,'Errado. A Lei Maria da Penha lida com violência doméstica e familiar.')">Lei Maria da Penha</button>
+      <button onclick="feedback(this,'Correto! A Lei nº 14.132/2021 adicionou o crime de perseguição ao Código Penal.')">Lei nº 14.132/2021</button>
+      <div class="result" id="quizResult5"></div>
+
+      <p><strong>6.</strong> Qual das frases a seguir **não** é uma atitude de um stalker?</p>
+      <button onclick="feedback(this,'Errado. Presentes não solicitados ou exagerados são um sinal de stalking.')">Enviar presentes não solicitados</button>
+      <button onclick="feedback(this,'Correto! Uma demonstração de afeto mútua e consensual é uma relação saudável, não stalking.')">Fazer elogios de forma consensual</button>
+      <div class="result" id="quizResult6"></div>
+      
+      <p><strong>7.</strong> Qual transtorno de personalidade pode estar associado ao stalking devido ao medo de abandono?</p>
+      <button onclick="feedback(this,'Correto! Transtorno de Personalidade Borderline está associado ao medo de abandono.')">Transtorno de Personalidade Borderline</button>
+      <button onclick="feedback(this,'Errado. Embora possa ter relações, o Transtorno de Personalidade Antissocial está mais ligado à falta de empatia e manipulação.')">Transtorno de Personalidade Antissocial</button>
+      <div class="result" id="quizResult7"></div>
+      
+    </section>
+
+    <section id="alertas" class="section">
+      <h2>Sinais de Alerta</h2>
+      <ul>
+        <li>
+          <strong>Monitoramento obsessivo:</strong> O stalker vigia a vida da vítima em detalhes. Isso inclui não apenas o monitoramento constante das redes sociais (curtidas em fotos antigas, visualização de stories), mas também a busca por informações pessoais e de rotina.
+        </li>
+        <li>
+          <strong>Contato indesejado e persistente:</strong> Ele envia mensagens, ligações, e-mails ou presentes de forma insistente, mesmo após a vítima ter expressado claramente o desejo de não ser contatada. A falta de respeito pelo "não" é um dos maiores sinais.
+        </li>
+        <li>
+          <strong>Aparecer sem aviso:</strong> O stalker aparece em locais onde a vítima frequenta (trabalho, academia, casa de amigos) sem ser convidado. Ele pode usar desculpas para justificar sua presença, mas o objetivo é criar uma sensação de onipresença.
+        </li>
+        <li>
+          <strong>Ameaças e intimidação:</strong> A perseguição pode escalar para ameaças diretas ou indiretas à vítima, seus familiares ou amigos. O objetivo é controlar pelo medo, forçando a vítima a ceder à sua vontade.
+        </li>
+        <li>
+          <strong>Espalhar rumores e difamação:</strong> Para isolar a vítima e justificar seu próprio comportamento, o stalker pode começar a espalhar boatos, mentiras ou informações pessoais. Esse tipo de assédio visa manchar a reputação da vítima.
+        </li>
+      </ul>
+      <p><em>Se você ou alguém que conhece passa por isso, procure ajuda especializada e as autoridades competentes. A Lei nº 14.132/2021 tipifica a perseguição (stalking) como crime no Brasil.</em></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Página educativa criada por <strong>Bruno Reallyme</strong>, criador do <a href="https://universoreallyme.com.br" target="_blank">Universo Reallyme</a>.</p>
+    <p>Este conteúdo é informativo e não substitui apoio jurídico ou psicológico profissional.</p>
+  </footer>
+
+  <audio id="clickSound" src="https://actions.google.com/sounds/v1/cartoon/wood_plank_flicks.ogg"></audio>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      document.getElementById('clickSound').play();
+    }
+    
+    function feedback(btn, msg){
+      const resultDiv = btn.nextElementSibling;
+      resultDiv.textContent = msg;
+      
+      document.getElementById('clickSound').play();
+    }
+  </script>
+</body>
+</html>
